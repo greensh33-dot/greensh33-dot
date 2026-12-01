@@ -8,9 +8,9 @@ In 2026, a family asked about a Greenville-area swing dance they remembered from
 
 On December 1, 2026, Flickr displayed **95,639 photos** on my public photostream. The photographs can be browsed without signing in. [Kenaz Photography photostream](https://www.flickr.com/photos/greensh/)
 
-## On the dance floor in 360°
+## On the dance floor at Landmark Hall
 
-At Upstate Swing’s December 1, 2016 dance at Landmark Hall, couples turn and change places all around the camera. This short panoramic video shows how several pairs share the floor in the same moment. [Watch the Upstate Swing dance in 360° on YouTube (2:27)](https://www.youtube.com/watch?v=ZT84G-QqSzY).
+At Upstate Swing’s December 1, 2016 dance at Landmark Hall, couples turn and change places all around the camera. The fixed panoramic view shows how several pairs share the floor in the same moment. [Watch the Upstate Swing dance at Landmark Hall (2:27)](https://www.youtube.com/watch?v=ZT84G-QqSzY).
 
 ## Selected Facebook galleries
 
