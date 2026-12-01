@@ -1,32 +1,26 @@
-# Sean Green
+# Manufacturing systems & business intelligence
 
-I build and support manufacturing systems that connect shop-floor records to decisions in Operations and Quality. As CI Manager, I continued to own production reporting, investigate discrepancies, and direct modernization of the applications behind the reports.
+I’m Sean Green. I build the systems that plant teams use to record production, explain downtime, and decide what to work on next. As CI Manager, I retained hands-on ownership of Reliability, our multi-site operations management system, and led the weekly Operations project review.
 
-[Read my CI Manager responsibilities](portfolio/ci-manager.md), including weekly project leadership, operating standards and audits, and hands-on manufacturing BI support.
+## Featured work · Manufacturing Operations Analytics
 
-## Manufacturing systems ownership
+[![Preview of the manufacturing OEE dashboard](https://greensh33-dot.github.io/manufacturing-operations-analytics/images/oee-overview.jpg)](https://greensh33-dot.github.io/manufacturing-operations-analytics/)
 
-As CI Manager, I was the day-to-day administrator for Reliability, our manufacturing Operations Management System. I granted operator access, configured downtime reasons by area, maintained equipment and item target rates, and restored failed data imports and reports. I also managed ownership and failure notifications for 39 production SQL Server Agent jobs. [See my hands-on Reliability administration](https://greensh33-dot.github.io/manufacturing-operations-analytics/reliability-oms.html#administration)
+**[Take the Power BI dashboard tour](https://greensh33-dot.github.io/manufacturing-operations-analytics/)** · Follow a synthetic order from the frozen schedule through production and release. The tour pairs the graphical dashboard used in shift huddles with the detailed reporting used to investigate a number.
 
-## Application development
+## Portfolio by discipline
 
-[Explore the Pansteller showcase](https://github.com/greensh33-dot/pansteller-showcase) for gameplay, Arena options, the development case study, and the roadmap.
-
-[Browse my application gallery](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html). Start with the MES-to-Reliability API, the Intelligence Hub and the web Console. Then browse all 74 Access application families across 10 disciplines, including training, procurement, warehouse analytics and software assurance.
-
-## Project management
-
-I managed regulated plant capital projects, coordinated enterprise software delivery and chaired the weekly Operations project review as CI Manager. [Explore my project management portfolio](https://github.com/greensh33-dot/greensh33-dot/blob/main/portfolio/project-management.md)
-
-## Software compliance and SQA
-
-I authored qualification protocols and validation summaries, reviewed change tests, and documented release readiness for manufacturing and quality systems. [Explore my software quality portfolio](https://github.com/greensh33-dot/greensh33-dot/blob/main/portfolio/software-quality.md)
-
-## Manufacturing systems and business intelligence
-
-| Explore | What you can inspect |
+| Discipline | What I did |
 | --- | --- |
-| [Manufacturing Operations Analytics](https://greensh33-dot.github.io/manufacturing-operations-analytics/) | A browser tour of two Power BI dashboards. Follow a synthetic order from its frozen schedule through production and release. |
-| [When the schedule feed goes missing](https://greensh33-dot.github.io/manufacturing-operations-analytics/schedule-trace.html) | Trace shop-floor output and a frozen schedule into SQL reporting. Inspect what happens to the measure when its planning input fails. |
-| [The skipped item prompt](https://greensh33-dot.github.io/manufacturing-operations-analytics/workflow.html) | Replay the operator action I used to demonstrate a defect in an agent-assisted rewrite and check the repair locally. |
-| [Which target applied on the day of production?](https://github.com/greensh33-dot/historical-rate-check) | Inspect a small SQL model that compares historical and latest production targets. Four synthetic runs exercise the rate change, a missing standard and product isolation. |
+| [Manufacturing systems ownership](https://greensh33-dot.github.io/manufacturing-operations-analytics/reliability-oms.html#administration) | Administered operator access, downtime codes and target rates. Restored failed imports and managed ownership and failure notifications for 39 production SQL Server Agent jobs. |
+| [Continuous improvement](portfolio/ci-manager.md) | Chaired weekly project reviews, maintained operating standards and audited manufacturing huddle boards. |
+| [Application development](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html) | Developed manufacturing and business applications, including 74 Access application families across 10 disciplines. The gallery also covers the MES interface, Intelligence Hub and web Console. |
+| [Project management](portfolio/project-management.md) | Managed regulated plant capital projects and coordinated enterprise software delivery across Operations, Quality and IT. |
+| [Software quality & validation](portfolio/software-quality.md) | Authored qualification protocols and validation summaries, reviewed change tests and documented release readiness. |
+
+## Engineering case studies
+
+- **[Historical production targets](https://github.com/greensh33-dot/historical-rate-check)** — Run a SQL investigation with synthetic records to see how a later target change can distort historical performance.
+- **[A missing schedule feed](https://greensh33-dot.github.io/manufacturing-operations-analytics/schedule-trace.html)** — Trace a reporting discrepancy from the published measure back to its planning input.
+- **[A skipped operator prompt](https://greensh33-dot.github.io/manufacturing-operations-analytics/workflow.html)** — Replay the workflow I used to demonstrate a regression and verify the repair locally.
+- **[Pansteller](https://github.com/greensh33-dot/pansteller-showcase)** — My independent, agent-assisted strategy simulation in C# and Godot. I used playthrough findings to prioritize fixes. The Iron Patrol case shows how Codex verified that a fleet refit was paid for once and survived a fresh-process reload. [Read the refit case study](https://github.com/greensh33-dot/pansteller-showcase/blob/main/case-study.md).
