@@ -2,6 +2,10 @@
 
 I build and support manufacturing systems that connect shop-floor records to decisions in Operations and Quality. As CI Manager, I continued to own production reporting, investigate discrepancies, and direct modernization of the applications behind the reports.
 
+## Application development
+
+[Browse my application gallery](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html). Start with the MES-to-Reliability API, the Intelligence Hub and the web Console. Then explore business applications for training, procurement, warehouse analytics and software assurance.
+
 ## Project management
 
 I managed regulated plant capital projects, coordinated enterprise software delivery and chaired the weekly Operations project review as CI Manager. [Explore my project management portfolio](https://github.com/greensh33-dot/greensh33-dot/blob/main/portfolio/project-management.md)
