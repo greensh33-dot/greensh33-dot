@@ -2,6 +2,27 @@
 
 My work across Bausch + Lomb and Nutra/IVC included software change control, regression test review, qualification protocols, and validation summaries. Three examples show how I used that evidence to judge whether a change was ready for its next step.
 
+## Validation work by discipline
+
+At Nutra/IVC, I authored the 401 requests and changes in the original two-site validation register. A separate review of retained test plans identified at least 267 distinct request IDs for which a plan names me as its initial author.
+
+The first column counts register entries by primary discipline. The second counts each request ID once, even if I authored several plans for it. One request ID spanning two disciplines has its own row in the plan review. Execution and approval are documented separately for individual changes.
+
+| Discipline | Requests and changes authored | Request IDs with documented test-plan authorship |
+| --- | ---: | ---: |
+| Manufacturing operations | 134 | 90 |
+| Laboratory and QC | 63 | 35 |
+| Supply chain and materials | 45 | 36 |
+| Product and specification management | 42 | 30 |
+| Discipline undetermined | 34 | 21 |
+| Packaging and labeling | 24 | 16 |
+| Quality systems and compliance | 23 | 16 |
+| IT and business systems | 15 | 9 |
+| Engineering, facilities and safety | 13 | 10 |
+| Training and qualification | 8 | 3 |
+| Cross-discipline (product and manufacturing) | — | 1 |
+| **Total** | **401** | **267** |
+
 ## Training records after an interrupted session
 
 At Bausch + Lomb, an interrupted verification session could leave a duplicate incomplete training record. I worked on the training system as a developer and SQA specialist and authored the release validation report. The acceptance check was specific: interrupt the workflow and verify that it records the incomplete verification once.

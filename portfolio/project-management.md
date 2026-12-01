@@ -6,6 +6,19 @@ I managed plant capital projects as a Senior Project Engineer at Bausch + Lomb a
 
 My capital portfolio covered utilities, facilities, production and packaging equipment. I developed scopes and funding justifications, coordinated contractors and validation teams, and managed estimates, schedules and change orders. The portfolio records **145 distinct project IDs and approximately $5.27 million in spending** in dollars of the period. That figure represents recorded project spending across the portfolio.
 
+### Capital projects by discipline
+
+Each distinct capital project ID is counted once under its primary purpose.
+
+| Discipline | Projects |
+| --- | ---: |
+| Plant IT, maintenance and traceability systems | 35 |
+| Laboratory and process instrumentation | 33 |
+| Production and packaging equipment | 33 |
+| Facilities, security and life safety | 28 |
+| Plant electrical systems and utilities | 16 |
+| **Total** | **145** |
+
 One tank replacement illustrates what schedule ownership meant on the plant floor. Before shutdown, I coordinated the work and pressed for a shorter return-to-service schedule. Mechanical work was one dependency. Qualification also depended on an agitator work order, chemistry results and a microbiology disposition. Those dependencies determined what the team could responsibly promise Production. My documented involvement covers shutdown planning and qualification coordination.
 
 ## Enterprise software delivery
