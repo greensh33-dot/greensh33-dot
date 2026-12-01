@@ -24,3 +24,7 @@ I’m Sean Green. I build the systems that plant teams use to record production,
 - **[A missing schedule feed](https://greensh33-dot.github.io/manufacturing-operations-analytics/schedule-trace.html)** — Trace a reporting discrepancy from the published measure back to its planning input.
 - **[A skipped operator prompt](https://greensh33-dot.github.io/manufacturing-operations-analytics/workflow.html)** — Replay the workflow I used to demonstrate a regression and verify the repair locally.
 - **[Pansteller](https://github.com/greensh33-dot/pansteller-showcase)** — My independent, agent-assisted strategy simulation in C# and Godot. I used playthrough findings to prioritize fixes. The Iron Patrol case shows how Codex verified that a fleet refit was paid for once and survived a fresh-process reload. [Read the refit case study](https://github.com/greensh33-dot/pansteller-showcase/blob/main/case-study.md).
+
+## Personal project · Kenaz Photography
+
+Kenaz Photography is my self-funded professional hobby. I photograph swing and contra dances in Upstate South Carolina and publish dated galleries so dancers can find a particular band, venue or night years later. [Explore the dance archive and selected public galleries](portfolio/kenaz-photography.md).
