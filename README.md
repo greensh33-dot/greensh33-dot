@@ -1,6 +1,10 @@
 # Manufacturing systems & business intelligence
 
-I’m Sean Green. I build the systems that plant teams use to record production, explain downtime, and decide what to work on next. As CI Manager, I retained hands-on ownership of Reliability, our multi-site operations management system, and led the weekly Operations project review.
+As BI Solution Architect, I connected shop-floor production records, ERP work orders, and Power BI reporting. As CI Manager, I retained day-to-day ownership of Reliability, our multi-site manufacturing operations system, and led the weekly Operations project review.
+
+- [Tour the Power BI dashboards used for shift reviews and production investigations](https://greensh33-dot.github.io/manufacturing-operations-analytics/)
+- [See why the same run shows 80% or 100% of target in a synthetic SQL case](https://github.com/greensh33-dot/historical-rate-check)
+- [Follow a tank replacement through shutdown planning and qualification dependencies](portfolio/tank-readiness.md)
 
 ## Featured work · Manufacturing Operations Analytics
 
@@ -15,12 +19,12 @@ I’m Sean Green. I build the systems that plant teams use to record production,
 | [Manufacturing systems ownership](https://greensh33-dot.github.io/manufacturing-operations-analytics/reliability-oms.html#administration) | Administered operator access, downtime codes and target rates. Restored failed imports and managed ownership and failure notifications for 39 production SQL Server Agent jobs. |
 | [Continuous improvement](portfolio/ci-manager.md) | Chaired weekly project reviews, maintained operating standards and audited manufacturing huddle boards. |
 | [Application development](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html) | Developed manufacturing and business applications, including 74 Access application families across 10 disciplines. The gallery also covers the MES interface, Intelligence Hub and web Console. |
-| [Project management](portfolio/project-management.md) | Managed regulated plant capital projects and coordinated enterprise software delivery across Operations, Quality and IT. |
-| [Software quality & validation](portfolio/software-quality.md) | Authored qualification protocols and validation summaries, reviewed change tests and documented release readiness. |
+| [Project management](portfolio/project-management.md) | My regulated plant capital portfolio records **145 distinct capital project IDs**. I also coordinated enterprise software delivery across Operations, Quality and IT. |
+| [Software quality & validation](portfolio/software-quality.md) | Retained test plans name me as initial author for **at least 267 distinct request IDs**. I also authored qualification protocols and validation summaries and reviewed change tests. |
 
 ## Engineering case studies
 
-- **[Historical production targets](https://github.com/greensh33-dot/historical-rate-check)** — Run a SQL investigation with synthetic records to see how a later target change can distort historical performance.
+- **[Why one run shows 80% or 100% of target](https://github.com/greensh33-dot/historical-rate-check)** — Run a SQL investigation with synthetic records to see how a later target change can distort historical performance.
 - **[A missing schedule feed](https://greensh33-dot.github.io/manufacturing-operations-analytics/schedule-trace.html)** — Trace a reporting discrepancy from the published measure back to its planning input.
 - **[A skipped operator prompt](https://greensh33-dot.github.io/manufacturing-operations-analytics/workflow.html)** — Replay the workflow I used to demonstrate a regression and verify the repair locally.
 - **[Pansteller](https://github.com/greensh33-dot/pansteller-showcase)** — My independent, agent-assisted strategy simulation in C# and Godot. I used playthrough findings to prioritize fixes. The Iron Patrol case shows how Codex verified that a fleet refit was paid for once and survived a fresh-process reload. [Read the refit case study](https://github.com/greensh33-dot/pansteller-showcase/blob/main/case-study.md).
