@@ -2,6 +2,16 @@
 
 I build and support manufacturing systems that connect shop-floor records to decisions in Operations and Quality. As CI Manager, I continued to own production reporting, investigate discrepancies, and direct modernization of the applications behind the reports.
 
+## Project management
+
+I managed regulated plant capital projects, coordinated enterprise software delivery and chaired the weekly Operations project review as CI Manager. [Explore my project management portfolio](https://github.com/greensh33-dot/greensh33-dot/blob/main/portfolio/project-management.md)
+
+## Software compliance and SQA
+
+I authored qualification protocols and validation summaries, reviewed change tests, and documented release readiness for manufacturing and quality systems. [Explore my software quality portfolio](https://github.com/greensh33-dot/greensh33-dot/blob/main/portfolio/software-quality.md)
+
+## Manufacturing systems and business intelligence
+
 | Explore | What you can inspect |
 | --- | --- |
 | [Manufacturing Operations Analytics](https://greensh33-dot.github.io/manufacturing-operations-analytics/) | A browser tour of two Power BI dashboards. Follow a synthetic order from its frozen schedule through production and release. |
