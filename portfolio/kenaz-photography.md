@@ -4,7 +4,11 @@ Kenaz Photography is my self-funded professional hobby. I photograph the social 
 
 In 2026, a family asked about a Greenville-area swing dance they remembered from roughly ten years earlier. Using the date, venue and band in my album titles, I traced that evening to two 55-item galleries from July 9, 2016. One is linked below.
 
-## Selected public galleries
+## Flickr photostream
+
+On December 1, 2026, Flickr displayed **95,639 photos** on my public photostream. The photographs can be browsed without signing in. [Kenaz Photography photostream](https://www.flickr.com/photos/greensh/)
+
+## Selected Facebook galleries
 
 These four event albums are hosted on my personal Facebook account.
 
@@ -13,7 +17,7 @@ These four event albums are hosted on my personal Facebook account.
 - [Swing Dance with The Carousers at the Spinning Jenny, July 9, 2016](https://www.facebook.com/media/set/?set=a.10210776587837590&type=3)
 - [The Heathens Masquerade Ball 7, October 20, 2023](https://www.facebook.com/media/set/?set=a.10233586292065940&type=3)
 
-## The archive in numbers
+## Facebook archive in numbers
 
 My December 1, 2026 inventory of my personal Facebook archive counted **2,453 albums, 438,931 photo records and 558 separately indexed videos**. Album photo timestamps span 2009–2026. These totals include personal albums, contributed images and alternate edits of the same exposure.
 
