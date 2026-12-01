@@ -10,6 +10,8 @@ As CI Manager, I was the day-to-day administrator for Reliability, our manufactu
 
 ## Application development
 
+[Explore Pansteller](portfolio/pansteller.md), my independent C# and Godot strategy simulation and a case study in agent-assisted development.
+
 [Browse my application gallery](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html). Start with the MES-to-Reliability API, the Intelligence Hub and the web Console. Then browse all 74 Access application families across 10 disciplines, including training, procurement, warehouse analytics and software assurance.
 
 ## Project management
