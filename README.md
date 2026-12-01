@@ -4,7 +4,7 @@ I build and support manufacturing systems that connect shop-floor records to dec
 
 ## Application development
 
-[Browse my application gallery](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html). Start with the MES-to-Reliability API, the Intelligence Hub and the web Console. Then explore business applications for training, procurement, warehouse analytics and software assurance.
+[Browse my application gallery](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html). Start with the MES-to-Reliability API, the Intelligence Hub and the web Console. Then browse all 74 Access application families across 10 disciplines, including training, procurement, warehouse analytics and software assurance.
 
 ## Project management
 
