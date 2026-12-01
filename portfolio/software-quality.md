@@ -23,6 +23,8 @@ The first column counts register entries by primary discipline. The second count
 | Cross-discipline (product and manufacturing) | — | 1 |
 | **Total** | **401** | **267** |
 
+[Inspect the receiving-rule validation matrix](receiving-rule.md)
+
 ## Training records after an interrupted session
 
 At Bausch + Lomb, an interrupted verification session could leave a duplicate incomplete training record. I worked on the training system as a developer and SQA specialist and authored the release validation report. The acceptance check was specific: interrupt the workflow and verify that it records the incomplete verification once.

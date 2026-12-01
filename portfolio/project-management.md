@@ -19,6 +19,8 @@ Each distinct capital project ID is counted once under its primary purpose.
 | Plant electrical systems and utilities | 16 |
 | **Total** | **145** |
 
+[Closeout brief and sample PLM archive index](plm-closeout.md) · [Tank return-to-service dependency diagram](tank-readiness.md)
+
 One tank replacement illustrates what schedule ownership meant on the plant floor. Before shutdown, I coordinated the work and pressed for a shorter return-to-service schedule. Mechanical work was one dependency. Qualification also depended on an agitator work order, chemistry results and a microbiology disposition. Those dependencies determined what the team could responsibly promise Production. My documented involvement covers shutdown planning and qualification coordination.
 
 ## Enterprise software delivery
