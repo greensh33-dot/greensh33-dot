@@ -2,6 +2,8 @@
 
 I build and support manufacturing systems that connect shop-floor records to decisions in Operations and Quality. As CI Manager, I continued to own production reporting, investigate discrepancies, and direct modernization of the applications behind the reports.
 
+[Read my CI Manager responsibilities](portfolio/ci-manager.md), including weekly project leadership, operating standards and audits, and hands-on manufacturing BI support.
+
 ## Manufacturing systems ownership
 
 As CI Manager, I was the day-to-day administrator for Reliability, our manufacturing Operations Management System. I granted operator access, configured downtime reasons by area, maintained equipment and item target rates, and restored failed data imports and reports. I also managed ownership and failure notifications for 39 production SQL Server Agent jobs. [See my hands-on Reliability administration](https://greensh33-dot.github.io/manufacturing-operations-analytics/reliability-oms.html#administration)
