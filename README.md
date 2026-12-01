@@ -2,6 +2,10 @@
 
 I build and support manufacturing systems that connect shop-floor records to decisions in Operations and Quality. As CI Manager, I continued to own production reporting, investigate discrepancies, and direct modernization of the applications behind the reports.
 
+## Manufacturing systems ownership
+
+I modernized and administered Reliability, the Operations Management System connecting production, planning, quality and workforce records. Follow a shift through the system and see how I supported the decisions made from it. [Explore the Reliability OMS case study](https://greensh33-dot.github.io/manufacturing-operations-analytics/reliability-oms.html)
+
 ## Application development
 
 [Browse my application gallery](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html). Start with the MES-to-Reliability API, the Intelligence Hub and the web Console. Then browse all 74 Access application families across 10 disciplines, including training, procurement, warehouse analytics and software assurance.
