@@ -17,6 +17,7 @@ As BI Solution Architect, I connected shop-floor production records, ERP work or
 | Discipline | What I did |
 | --- | --- |
 | [Manufacturing systems ownership](https://greensh33-dot.github.io/manufacturing-operations-analytics/reliability-oms.html#administration) | Administered operator access, downtime codes and target rates. Restored failed imports and managed ownership and failure notifications for 39 production SQL Server Agent jobs. |
+| [Manufacturing AI](https://greensh33-dot.github.io/manufacturing-operations-analytics/manufacturing-ai.html) | As CI Manager, I led the Reliability Intelligence Hub (RIH) through functional user acceptance testing so Operations could trace a missed target to production records. I proposed Obsidian as the next step for independently testing downtime explanations. |
 | [Continuous improvement](portfolio/ci-manager.md) | Chaired weekly project reviews, maintained operating standards and audited manufacturing huddle boards. |
 | [Application development](https://greensh33-dot.github.io/manufacturing-operations-analytics/applications.html) | Developed manufacturing and business applications, including 74 Access application families across 10 disciplines. The gallery also covers the MES interface, Intelligence Hub and web Console. |
 | [Project management](portfolio/project-management.md) | My regulated plant capital portfolio records **145 distinct capital project IDs**. I also coordinated enterprise software delivery across Operations, Quality and IT. |
