@@ -8,9 +8,9 @@ As BI Solution Architect, I connected shop-floor production records, ERP work or
 
 ## Featured work · Manufacturing Operations Analytics
 
-[![Preview of the manufacturing OEE dashboard](https://greensh33-dot.github.io/manufacturing-operations-analytics/images/oee-overview.jpg)](https://greensh33-dot.github.io/manufacturing-operations-analytics/)
+[![Preview of the manufacturing OEE dashboard](https://greensh33-dot.github.io/manufacturing-operations-analytics/images/oee-overview.jpg)](https://greensh33-dot.github.io/manufacturing-operations-analytics/order.html)
 
-**[Take the Power BI dashboard tour](https://greensh33-dot.github.io/manufacturing-operations-analytics/)** · Follow a synthetic order from the frozen schedule through production and release. The tour pairs the graphical dashboard used in shift huddles with the detailed reporting used to investigate a number.
+**[Follow one production order from plan to release](https://greensh33-dot.github.io/manufacturing-operations-analytics/order.html)** · Follow a synthetic order from the frozen schedule through production and release. The tour pairs the graphical dashboard used in shift huddles with the detailed reporting used to investigate a number.
 
 ## Portfolio by discipline
 
