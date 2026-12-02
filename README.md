@@ -24,6 +24,8 @@ As BI Solution Architect, I connected shop-floor production records, ERP work or
 
 ## Engineering case studies
 
+- **[Manufacturing AI: investigating a missed production target](https://greensh33-dot.github.io/manufacturing-operations-analytics/manufacturing-ai.html)** — A short presentation on the SQL-grounded reporting application I took to functional UAT as CI Manager, and the independent downtime investigation I proposed next.
+
 - **[Why one run shows 80% or 100% of target](https://github.com/greensh33-dot/historical-rate-check)** — Run a SQL investigation with synthetic records to see how a later target change can distort historical performance.
 - **[A missing schedule feed](https://greensh33-dot.github.io/manufacturing-operations-analytics/schedule-trace.html)** — Trace a reporting discrepancy from the published measure back to its planning input.
 - **[A skipped operator prompt](https://greensh33-dot.github.io/manufacturing-operations-analytics/workflow.html)** — Replay the workflow I used to demonstrate a regression and verify the repair locally.
